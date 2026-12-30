@@ -1,0 +1,610 @@
+Adriaanse Public Library
+ Adriaanse Avenue, Elsies River, 7490
+
+Athlone Public Library
+Athlone Public Library
+ Cnr Dobson and Klipfontein roads, Athlone, 7764
+
+Avondale Public Library
+Avondale Public Library
+ Civic Centre, Grosvenor Avenue, Avondale, Atlantis, 7349
+
+Belhar Public Library
+Belhar Public Library
+ Blackberry Crescent, Belhar
+
+Bellville Public Library
+Bellville Public Library
+ Carl Van Aswegen Street, Bellville
+
+Bellville South Public Library
+Bellville South Public Library
+ Kasselsvlei Road, Bellville South
+
+Bishop Lavis Public Library
+Bishop Lavis Public Library
+ Lavis Drive, Bishop Lavis
+
+Bloubergstrand Public Library
+Bloubergstrand Public Library
+ Andrew Foster Road, Bloubergstrand
+
+Bonteheuwel Public Library
+Bonteheuwel Public Library
+ Bonteheuwel Town Centre, Bluegum Street, Bonteheuwel
+
+Bothasig Public Library
+Bothasig Public Library
+ Vryburger Avenue, Bothasig
+
+Brackenfell Public Library
+Brackenfell Public Library
+ Paradys Street, Brackenfell
+
+Bridgetown Public Library
+Bridgetown Public Library
+ Cnr Cornflower and Heide streets, Bridgetown
+
+Brooklyn Public Library
+Brooklyn Public Library
+ Koeberg Road, Rugby
+
+Camps Bay Public Library
+Camps Bay Public Library
+ The Drive, Camps Bay
+
+Central Public Library
+Central Public Library
+ Old Drill Hall, Cnr Parade and Darling streets
+
+Claremont Public Library
+Claremont Public Library
+ Library Square, Wilderness Road, Claremont
+
+Colin Eglin Sea Point Public Library
+Colin Eglin Sea Point Public Library
+ Civic Centre, Cnr Three Anchor Bay and Main roads, Sea Point, 8001
+
+Crossroads Public Library
+Crossroads Public Library
+ Philippi Village, Cwangco Crescent, Philippi
+
+Delft Public Library
+Delft Public Library
+ Cnr Delft and Voorburg roads, Delft
+
+Delft South Public Library
+Delft South Public Library
+ Main Road, Delft South
+
+Dunoon Public Library
+Dunoon Public Library
+ 2 Waxberry Close, Dunoon, 7441
+
+Durbanville Public Library
+Durbanville Public Library
+ Cnr Oxford and Koeberg roads, Durbanville
+
+Edgemead Public Library
+Edgemead Public Library
+ Edgemead Avenue, Edgemead
+
+Eerste River Public Library
+Eerste River Public Library
+ Cnr Bobs Way and Beverley Street, Eerste River
+
+Eikendal Public Library
+Eikendal Public Library
+ Van Riebeecks Way, Kraaifontein
+
+Elsies River Public Library
+Elsies River Public Library
+ Civic Centre, Halt Road, Elsies River
+
+Fisantekraal Public Library
+Fisantekraal Public Library
+ Cnr Dullah Omar and Peter Mokaba streets, Fisantekraal
+
+Fish Hoek Public Library
+Fish Hoek Public Library
+ Central Circle, Fish Hoek
+
+Goodwood Public Library
+Goodwood Public Library
+ Cnr Voortrekker and Macdonald roads, Goodwood, 7460
+
+Gordon's Bay Public Library
+Gordon's Bay Public Library
+ Watt Street, Gordon’s Bay, 7151
+
+
+Grassy Park Public Library
+ Market Square, Grassy Park, 7945
+
+Gugulethu Public Library
+Gugulethu Public Library
+ NY 144, Gugulethu, 7784
+
+Hangberg Public Library
+Hangberg Public Library
+ Bay View Road, Hout Bay Harbour, 7800
+
+Hanover Park Public Library
+Hanover Park Public Library
+ Cnr Hanover Park Avenue and Surran Road, Hanover Park, 7780
+
+Harare Public Library
+Harare Public Library
+ 42 Ncumo Road, Harare Square, Harare, Khayelitsha, 7784
+
+Heideveld Public Library
+Heideveld Public Library
+ Cnr Heideveld and Hogsback Road, Heideveld, 7764
+
+Hout Bay Public Library
+Hout Bay Public Library
+ Melkhout Crescent, Hout Bay, 7800
+
+Huguenot Square Public Library
+Huguenot Square Public Library
+ Cnr Belhar Drive and Huguenot Road, Belhar, 7490
+
+Kensington Public Library
+Kensington Public Library
+ Cnr 11th and Factreton avenues, Kensington, 7405
+
+Khayelitsha Public Library
+Khayelitsha Public Library
+ Bonga Drive, Site B, Khayelitsha, 7530
+
+Kloof Street Public Library
+Kloof Street Public Library
+ 122b Kloof Street, Tamboerskloof, 8001
+
+Koeberg Public Library
+Koeberg Public Library
+ Merchant Walk, Duynefontein, Melkbosstrand, 7441
+
+Kommetjie Public Library
+Kommetjie Public Library
+ Somerset Road, Kommetjie, 7975
+
+Kraaifontein Public Library
+Kraaifontein Public Library
+ Brighton Way, Kraaifontein, 7570
+
+Kuils River Public Library
+Kuils River Public Library
+ Cnr Carinus and Van der Stel streets, Kuils River, 7580
+
+Kulani Public Library
+Kulani Public Library
+ Makabeni Street, Khayelitsha, 7784
+
+Kuyasa Public Library
+Kuyasa Public Library
+ Walter Sisulu Road, Kuyasa, Khayelitsha, 7530
+
+Langa Public Library
+Langa Public Library
+ Cnr Washington Street and Mendi Avenue, Langa, 7445
+
+Lansdowne Public Library
+Lansdowne Public Library
+ Cnr Church Street and Lansdowne Road, Lansdowne, 7780
+
+Lentegeur Public Library
+Lentegeur Public Library
+ Civic Centre, Cnr Merridale Avenue and Melkbos Street, Lentegeur, 7785
+
+Leonsdale Public Library
+Leonsdale Public Library
+ 12th Avenue, Leonsdale, 7460
+
+Lotus River Public Library
+Lotus River Public Library
+ Buck Road, Lotus River, 7945
+
+Lwandle Public Library
+Lwandle Public Library
+ Vulindlela Road, Lwandle, 7143
+
+Macassar Public Library
+Macassar Public Library
+ 10 Bind Avenue, Macassar, 7143
+
+Maitland Public Library
+Maitland Public Library
+ Cnr Colin and Voortrekker roads, Maitland, 7405
+
+Mamre Public Library
+Mamre Public Library
+ Main Road, Mamre
+
+Manenberg Public Library
+Manenberg Public Library
+ Cnr Sabie and Thames roads, Manenberg, 7764
+
+Masakhane Public Library
+Masakhane Public Library
+ Ntlazana Road, Khayelitsha, 7530
+
+Masiphumelele Public Library
+Masiphumelele Public Library
+ 1572 Motopeng Street, Masiphumelele, 7975
+
+Meadowridge Public Library
+Meadowridge Public Library
+
+Melton Rose Public Library
+ Cnr Fynbos and Melkbos streets, Melton Rose, 7100
+
+Mfuleni Public Library
+Mfuleni Public Library
+ Mfuleni Town Council, Main Road, Mfuleni
+
+Milnerton Public Library
+Milnerton Public Library
+ Pienaar Road, Milnerton, 7441
+
+Moses Mabhida Public Library
+Moses Mabhida Public Library
+ Tungwana Road, Site C, Khayelitsha, 7530
+
+Mowbray Public Library
+Mowbray Public Library
+ 31 Main Road, Mowbray, 7700
+
+Muizenberg Public Library
+Muizenberg Public Library
+ Cnr Atlantic and Beach roads, Muizenberg, 7945
+
+Nazeema Isaacs Public Library
+Nazeema Isaacs Public Library
+ Cekeca Road, Town 3, Village 5, Khayelitsha, 7784
+
+Nyanga Public Library
+Nyanga Public Library
+ Freedom Square, Nyanga, 7750
+
+Observatory Public Library
+Observatory Public Library
+ 83 Station Road, Observatory, 7925
+
+Ocean View Public Library
+Ocean View Public Library
+ Carina Close, Ocean View, 7975
+
+Ottery Public Library
+Ottery Public Library
+ Cnr Bruce and Edwards roads, Ottery, 7800
+
+Parow Public Library
+Parow Public Library
+ Cnr Mcintyre Street and 1st Avenue, Parow, 7500
+
+PD Paulse Public Library
+PD Paulse Public Library
+ Rietvlei Way, Sarepta, 7580
+
+Pelican Park Satellite Public Library
+Pelican Park Satellite Public Library
+ Barbet Street, Pelican Park, 7945
+
+Philippi East Public Library
+Philippi East Public Library
+ Lower Crossroads, Philippi East
+
+Pinelands Public Library
+Pinelands Public Library
+ Howard Centre, Pinelands, 7405
+
+Plumstead Public Library
+Plumstead Public Library
+ The Village Square, Yudelman’s Lane, Plumstead, 7800
+
+Ravensmead Public Library
+Ravensmead Public Library
+ Edgar Bullock Street, Ravensmead, 7504
+
+Retreat Public Library
+Retreat Public Library
+ Joe Marks Boulevard, Retreat, 7945
+
+Rocklands Public Library
+Rocklands Public Library
+ Civic Centre, Cnr Park Ave and Spine Road, Rocklands, 7785
+
+Rondebosch Public Library
+Rondebosch Public Library
+ Town Hall, Hall Road, Rondebosch, 7700
+
+Rylands Public Library
+Rylands Public Library
+ Balu Parker Drive, Gatesville, 7764
+
+Scottsdene Public Library
+Scottsdene Public Library
+ Eoan Way, Scottsdene, 7570
+
+Simon's Town Satellite Public Library
+Simon's Town Satellite Public Library
+ St Georges Street, Simon’s Town
+
+Sir Lowry's Pass Public Library
+Sir Lowry's Pass Public Library
+ Brinkhuis Street, Sir Lowrys Pass, 7133
+
+Somerset West Public Library
+Somerset West Public Library
+ Cnr Victoria and Andries Pretorius streets, Somerset West, 7130
+
+Southfield Public Library
+Southfield Public Library
+ Cnr Victoria and Casino roads, Southfield, 7800
+
+Strand Public Library
+Strand Public Library
+ 60 Lower Gordon’s Bay Road, Strand, 7140
+
+Strandfontein Public Library
+Strandfontein Public Library
+ Cnr Welgelegen Road and Dennegeur Avenue, Strandfontein, 7798
+
+Table View Public Library
+Table View Public Library
+ Birkenhead Road, Table View, 7441
+
+
+Tafelsig Public Library
+ Cnr Kilimanjaro and Pyrenees streets, Tafelsig, 7785
+
+Tokai Public Library
+Tokai Public Library
+ Tokai Road, Tokai, 7945
+
+Town Centre Public Library
+Town Centre Public Library
+ Mitchell’s Plain Town Centre, Symphony Walk, Mitchell’s Plain
+
+Tyger Valley Public Library
+Tyger Valley Public Library
+ Lower Level, Tygervalley Centre, Bellville, 7530
+
+Valhalla Park Public Library
+Valhalla Park Public Library
+ Angela Street, Valhalla Park, 7490
+
+Vredehoek Satellite Public Library
+Vredehoek Satellite Public Library
+ 14 Derry Street, Vredehoek, 8001
+
+Weltevreden Public Library
+Weltevreden Public Library
+ Oliver Tambo Drive, Weltevreden Valley, 7785
+
+Wesfleur Public Library
+Wesfleur Public Library
+ Wesfleur Circle, Atlantis
+
+Westridge Public Library
+Westridge Public Library
+ Civic Centre, Westpoort Road, Westridge, 7785
+
+Woodstock Public Library
+Woodstock Public Library
+ Cnr Clyde and Aberdeen roads, Town Hall, Woodstock
+
+Wynberg Public Library
+Wynberg Public Library
+ Maynardville, Wynberg, 7800
+
+Arderne Gardens
+ 222 Main Road, Claremont
+
+De Waal Park
+De Waal Park
+ Upper Orange Road, Gardens
+
+Durbanville Rose Garden
+Durbanville Rose Garden
+ Durban Road, Durbanville
+
+Jack Muller Park
+Jack Muller Park
+ Frans Conradie Drive, Bellville
+
+Khayelitsha Wetlands Park
+Khayelitsha Wetlands Park
+ Hlanga Road, Khayelitsha
+
+Maynardville Park
+Maynardville Park
+ Cnr Church and Wolfe Street, Wynberg
+
+Nantes Park
+Nantes Park
+ Appledene Road, Bridgetown, Athlone
+
+Rondebosch Park
+Rondebosch Park
+ Cnr Campground and Sandown roads, Rondebosch
+
+Roome Park
+Roome Park
+ Corner of William Mason Road and Roome Crescent, Bishop Lavis
+
+The Company's Garden
+The Company's Garden
+ 19 Queen Victoria Street, Cape Town
+
+Trafalgar Park
+Trafalgar Park
+ Cnr Victoria Road and Searle Street, Woodstock
+
+Westridge Gardens
+Westridge Gardens
+ Morgenster Road, Mitchells Plain
+
+Wynberg Park
+Wynberg Park
+ Cnr Klaassens and Trovato Link Road, Wynberg
+
+Zandvlei Recreational Park
+Zandvlei Recreational Park
+ Promenade Road, Muizenberg
+
+Athlone
+Atlantis
+Beacon Valley
+Belhar
+Bellville Park
+Bellville South
+Bellville
+Bergvliet/Meadowridge
+Bishop Lavis
+Bishopscourt/Constantia
+Blackheath
+Bloekombos
+Bloubergstrand/Table View
+Blue Downs
+Bonteheuwel
+Bothasig
+Brackenfell
+Brooklyn/Rugby
+Browns Farms/Samora Machel
+Camps Bay/Clifton
+Cape Town Farms
+Capri
+Capricorn/Muizenberg
+Claremont/Kenilworth
+Clovelly
+Coniston Park/Sheraton Park
+Crossroads/New Crossroads/Nyanga
+Da Gama Park
+De Waterkant/Green Point/Sea Point
+Delft Northeast
+Delft South
+Delft
+Diep River/Plumstead
+Doornbach
+Dreyersdal
+Dunoon
+Durbanville
+Eastridge
+Edgemead
+Eersterivier
+Elsies River
+Endlovini/Enkanini
+Eversdal
+Eyethu/Khaya
+Fairways
+Firgrove
+Fisantekraal
+Fish Hoek
+Freedom Park Airport
+Gardens
+Glencairn
+Goodwood
+Gordons Bay
+Grassy Park
+Gugulethu
+Hanover Park
+Harare
+Hazendal/Silvertown
+Heathfield/Southfield
+Heideveld
+Hout Bay
+Ilitha Park
+Imizamo Yethu
+Joe Slovo Park
+Kalk Bay/St James
+Kalkfontein/Highbury/Sarepta
+Kenridge/Welgemoed
+Kensington
+Kirstenhof
+Klipheuwel
+Knole Park
+Kommetjie/Scarborough
+Kosovo
+Kraaifontein East
+Kraaifontein Smallholdings
+Kraaifontein
+Kuils River
+Kuyasa
+Lakeside/Marina da Gama/Westlake
+Langa
+Langeberg
+Lansdowne
+Lavender Hill
+Lentegeur
+Llandudno
+Lotus River
+Lwandle
+Macassar
+Maitland Garden Village/Ndabeni
+Maitland
+Makaya/Town 2
+Makhaza
+Mamre
+Mandalay
+Manenberg
+Masiphumelele
+Melkbosstrand
+Mfuleni
+Milnerton
+Monte Vista
+Mowbray/Observatory
+Ndabeni Communal Trust
+Newlands
+Nomzamo
+Noordhoek
+Ocean View
+Oranjezicht
+Ottery
+Panorama/Welgelegen
+Parklands/Sunningdale
+Parkwood
+Parow Valley
+Parow
+Pelikan Park
+Pella
+Philadelphia
+Philippi East
+Phoenix
+Pinelands
+Plattekloof
+Primrose Park/ Surrey Estate
+Red Hill
+Retreat
+Richwood
+Rondebosch/Rosebank
+Ruyterwacht
+Salt River/Woodstock
+Schotschekloof
+Scottsdene
+Silver Town
+Simons Town
+Sir Lowrys Pass
+Site C
+Somerset West Non Urban
+Somerset West
+Steenberg
+Strand
+Strandfontein
+Summer Greens
+Tafelsig
+Tamboerskloof
+Thornton
+Tokai/Steenberg Estate
+Valhalla Park
+Vredehoek
+Vrygrond
+Wallacedene
+Wesbank
+Winnie Madikizela - Delft
+Witsand
+Woodlands
+Wynberg
+Zeekoei Vlei
+Zonnebloem/District Six
